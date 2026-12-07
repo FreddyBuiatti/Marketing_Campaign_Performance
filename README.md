@@ -3,6 +3,7 @@
 Which channels, campaign types and audiences actually perform better — and should budget move between them?
 
 **Author:** Frederico Bonatti Buiatti e Espindola (Freddy Buiatti) — Junior Data Analyst
+
 **Skills shown:** Python (pandas, matplotlib, SciPy), SQL (DuckDB/PostgreSQL), hypothesis testing, Streamlit, KPI definition (CTR, conversion rate, ROI, cost-per-click proxy)
 
 ## Business question
